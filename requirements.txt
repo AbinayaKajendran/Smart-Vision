@@ -1,0 +1,13 @@
+# Smart Vision AI - Pinned Dependencies
+# See FIX_SUMMARY.md for version rationale
+
+mediapipe==0.10.21
+numpy==1.26.4
+protobuf==4.25.9
+jax==0.4.30
+jaxlib==0.4.30
+opencv-python==4.5.5.62
+PyQt5>=5.15.0
+SpeechRecognition>=3.8.0
+pyaudio>=0.2.11
+pyautogui>=0.9.54

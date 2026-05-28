@@ -1,0 +1,1 @@
+{"scroll up": {"pattern": "01100", "action": "scroll_up"}, "left click": {"pattern": "11000", "action": "click"}, "right click": {"pattern": "10001", "action": "right_click"}}
